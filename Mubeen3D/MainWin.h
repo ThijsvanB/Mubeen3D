@@ -1,0 +1,7 @@
+#include <Windows.h>
+
+/*Main Window function*/
+HWND CreateMainWin(HINSTANCE hInst, LPCSTR title);
+
+/*Main Window procedure*/
+static LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam);
