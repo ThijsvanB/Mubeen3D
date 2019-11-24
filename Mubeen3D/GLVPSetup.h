@@ -1,5 +1,5 @@
 #include <gl/glew.h>
-
 #include <Windows.h>
 
+/*Make the viewport display 3d things*/
 void Render(HDC g_hdc);
