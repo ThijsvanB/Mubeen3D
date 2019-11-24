@@ -16,6 +16,9 @@
     <Filter Include="Source Files\GUI">
       <UniqueIdentifier>{b1dc4e60-0de7-4df4-90d8-bb888debfb2a}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\GL">
+      <UniqueIdentifier>{865a3062-3690-46e2-bc85-f9fe123415c4}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Mubeen3D.c">
@@ -27,6 +30,15 @@
     <ClCompile Include="MainWin.c">
       <Filter>Source Files\GUI</Filter>
     </ClCompile>
+    <ClCompile Include="ViewPort.c">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="GLCont.c">
+      <Filter>Source Files\GL</Filter>
+    </ClCompile>
+    <ClCompile Include="GLVPSetup.c">
+      <Filter>Source Files\GL</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GUI.h">
@@ -34,6 +46,15 @@
     </ClInclude>
     <ClInclude Include="MainWin.h">
       <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="ViewPort.h">
+      <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="GLCont.h">
+      <Filter>Source Files\GL</Filter>
+    </ClInclude>
+    <ClInclude Include="GLVPSetup.h">
+      <Filter>Source Files\GL</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

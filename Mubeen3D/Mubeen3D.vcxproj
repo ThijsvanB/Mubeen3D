@@ -123,13 +123,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="GLCont.c" />
+    <ClCompile Include="GLVPSetup.c" />
     <ClCompile Include="GUI.c" />
     <ClCompile Include="MainWin.c" />
     <ClCompile Include="Mubeen3D.c" />
+    <ClCompile Include="ViewPort.c" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="GLCont.h" />
+    <ClInclude Include="GLVPSetup.h" />
     <ClInclude Include="GUI.h" />
     <ClInclude Include="MainWin.h" />
+    <ClInclude Include="ViewPort.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
