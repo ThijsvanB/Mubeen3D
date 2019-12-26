@@ -22,6 +22,9 @@
     <Filter Include="Shaders">
       <UniqueIdentifier>{cd805f97-6d40-4832-959d-6d6d4d4a69e0}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\I/O">
+      <UniqueIdentifier>{4eed10f8-e291-40b3-9eb3-e9e30232e163}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Mubeen3D.c">

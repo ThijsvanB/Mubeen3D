@@ -30,6 +30,7 @@ LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 		CreateGLCont(hdc, hrc, hwnd);
 		break;
 	case WM_PAINT:
+		InitVp(lparam);
 		g_hdc = GetDC(hwnd);
 		Render(g_hdc);
 		break;
