@@ -2,30 +2,52 @@
 
 void DrawObj()
 {
-	GLuint triVBO;
+	GLfloat vertices[][3] =
+	{
+		{-1.0f, -1.0f, -1.0f},
+		{-1.0f, -1.0f, 1.0f},
+		{-1.0f, 1.0f, -1.0f},
+		{-1.0f, 1.0f, 1.0f},
+		{1.0f, -1.0f, -1.0f},
+		{1.0f, -1.0f, 1.0f},
+		{1.0f, 1.0f, -1.0f},
+		{1.0f, 1.0f, 1.0f}
+	};
 
-	const GLfloat diamond[4][2] = {
-	{  0.0,  1.0  }, /* Top point */
-	{  1.0,  0.0  }, /* Right point */
-	{  0.0, -1.0  }, /* Bottom point */
-	{ -1.0,  0.0  } }; /* Left point */
+	GLubyte normals[][3] =
+	{
+		{0.0f, 0.0f, -1.0f},
+		{-1.0f, 0.0f, 0.0f},
+		{0.0f, 0.0f, 1.0f},
+		{0.0f, 0.0f, 1.0f},
+		{1.0f, 0.0f, 0.0f},
+		{1.0f, 0.0f, 0.0f},
+		{0.0f, 1.0f, 0.0f},
+		{0.0f, -1.0f, 0.0f}
+	};
 
-	const GLfloat colors[4][3] = {
-	{  1.0,  0.0,  0.0  }, /* Red */
-	{  0.0,  1.0,  0.0  }, /* Green */
-	{  0.0,  0.0,  1.0  }, /* Blue */
-	{  1.0,  1.0,  1.0  } }; /* White */
-
-	glGenBuffers(1, &triVBO);
-	glBindBuffer(GL_ARRAY_BUFFER, triVBO);
-	glBufferData(GL_ARRAY_BUFFER, sizeof(diamond), diamond, GL_STATIC_DRAW);
-	glBindBuffer(GL_ARRAY_BUFFER, triVBO);
-
-	glVertexPointer(3, GL_FLOAT, 0, NULL);
+	GLubyte indices[][3] =
+	{
+		{0, 2, 3},
+		{0, 1, 3},
+		{0, 1, 5},
+		{0, 4, 5},
+		{0, 4, 6},
+		{0, 2, 6},
+		{4, 5, 7},
+		{4, 6, 7},
+		{2, 3, 7},
+		{2, 6, 7},
+		{3, 7, 5},
+		{3, 5, 1},
+	};
 
 	glEnableClientState(GL_VERTEX_ARRAY);
+	glEnableClientState(GL_NORMAL_ARRAY);
+	glVertexPointer(3, GL_FLOAT, 0, vertices);
+	glNormalPointer(GL_FLOAT, 0, normals);
 
-	glDrawArrays(GL_TRIANGLES, 0, sizeof(diamond) / sizeof(float) / 3);
+	glDrawElements(GL_TRIANGLES, sizeof(indices), GL_UNSIGNED_BYTE, indices);
 
-	glFlush();
+	glDisableClientState(GL_VERTEX_ARRAY);
 }

@@ -1,4 +1,5 @@
 #include "GLCont.h"
+#include "GLVPSetup.h"
 
 /*Main Window function*/
 HWND CreateMainWin(HINSTANCE hInst, LPCSTR title);
