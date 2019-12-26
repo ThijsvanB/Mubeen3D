@@ -9,7 +9,7 @@
 /*Main function*/
 int main(int agrc, char argv[])
 {
-	/*Get the handle for the window*/
+	/*Get the handle for the gui*/
 	HINSTANCE hInst = GetModuleHandle(NULL);
 
 	/*Initialize the GUI*/

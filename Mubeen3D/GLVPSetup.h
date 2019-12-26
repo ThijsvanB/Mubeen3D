@@ -1,4 +1,5 @@
-#include <gl/glew.h>
+#include "Objects.h"
+#include "LoadShaders.h"
 #include <Windows.h>
 
 /*Make the viewport display 3d things*/

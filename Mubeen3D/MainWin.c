@@ -21,11 +21,17 @@ HWND CreateMainWin(HINSTANCE hInst, LPCSTR title)
 
 LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
+	static HDC hdc, g_hdc;
+	static HGLRC hrc;
 	switch (umsg)
 	{
 	case WM_CREATE:
+		hdc = GetDC(hwnd);
+		CreateGLCont(hdc, hrc, hwnd);
 		break;
 	case WM_PAINT:
+		g_hdc = GetDC(hwnd);
+		Render(g_hdc);
 		break;
 	case WM_DESTROY:
 		PostQuitMessage(0);

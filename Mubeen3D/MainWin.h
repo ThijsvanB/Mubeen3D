@@ -1,4 +1,4 @@
-#include <Windows.h>
+#include "GLCont.h"
 
 /*Main Window function*/
 HWND CreateMainWin(HINSTANCE hInst, LPCSTR title);

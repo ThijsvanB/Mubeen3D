@@ -126,16 +126,22 @@
     <ClCompile Include="GLCont.c" />
     <ClCompile Include="GLVPSetup.c" />
     <ClCompile Include="GUI.c" />
+    <ClCompile Include="LoadShaders.c" />
     <ClCompile Include="MainWin.c" />
     <ClCompile Include="Mubeen3D.c" />
-    <ClCompile Include="ViewPort.c" />
+    <ClCompile Include="Objects.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GLCont.h" />
     <ClInclude Include="GLVPSetup.h" />
     <ClInclude Include="GUI.h" />
+    <ClInclude Include="LoadShaders.h" />
     <ClInclude Include="MainWin.h" />
-    <ClInclude Include="ViewPort.h" />
+    <ClInclude Include="Objects.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Fragmentshader.frag" />
+    <None Include="Vertexshader.vert" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -19,6 +19,9 @@
     <Filter Include="Source Files\GL">
       <UniqueIdentifier>{865a3062-3690-46e2-bc85-f9fe123415c4}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{cd805f97-6d40-4832-959d-6d6d4d4a69e0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Mubeen3D.c">
@@ -30,13 +33,16 @@
     <ClCompile Include="MainWin.c">
       <Filter>Source Files\GUI</Filter>
     </ClCompile>
-    <ClCompile Include="ViewPort.c">
-      <Filter>Source Files\GUI</Filter>
-    </ClCompile>
     <ClCompile Include="GLCont.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
     <ClCompile Include="GLVPSetup.c">
+      <Filter>Source Files\GL</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadShaders.c">
+      <Filter>Source Files\GL</Filter>
+    </ClCompile>
+    <ClCompile Include="Objects.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
   </ItemGroup>
@@ -47,14 +53,25 @@
     <ClInclude Include="MainWin.h">
       <Filter>Source Files\GUI</Filter>
     </ClInclude>
-    <ClInclude Include="ViewPort.h">
-      <Filter>Source Files\GUI</Filter>
-    </ClInclude>
     <ClInclude Include="GLCont.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
     <ClInclude Include="GLVPSetup.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
+    <ClInclude Include="LoadShaders.h">
+      <Filter>Source Files\GL</Filter>
+    </ClInclude>
+    <ClInclude Include="Objects.h">
+      <Filter>Source Files\GL</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Vertexshader.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="Fragmentshader.frag">
+      <Filter>Shaders</Filter>
+    </None>
   </ItemGroup>
 </Project>
