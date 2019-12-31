@@ -23,11 +23,13 @@ LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
 	static HDC hdc, g_hdc;
 	static HGLRC hrc;
+	HWND chwnd;
 	switch (umsg)
 	{
 	case WM_CREATE:
 		hdc = GetDC(hwnd);
 		CreateGLCont(hdc, hrc, hwnd);
+		chwnd = Createchild(hwnd);
 		break;
 	case WM_PAINT:
 		InitVp(lparam);
@@ -38,5 +40,26 @@ LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 		PostQuitMessage(0);
 		break;
 	}
+	return DefWindowProc(hwnd, umsg, wparam, lparam);
+}
+
+HWND Createchild(HWND hwndparent) {
+	WNDCLASS cwc = { 0 };
+
+	cwc.lpszClassName = "child class";
+	cwc.lpfnWndProc = Childproc;
+	cwc.hbrBackground = CreateSolidBrush(RGB(100, 100, 100));
+
+	RegisterClass(&cwc);
+
+	HWND hwnd = CreateWindowW(cwc.lpszClassName, NULL,
+		WS_CHILD | WS_VISIBLE,
+		750, 520, 100, 100,
+		hwndparent, (HMENU)1, NULL, NULL);
+
+	return hwnd;
+}
+
+static LRESULT CALLBACK Childproc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam) {
 	return DefWindowProc(hwnd, umsg, wparam, lparam);
 }

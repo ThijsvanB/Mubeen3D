@@ -42,9 +42,6 @@
     <ClCompile Include="GLVPSetup.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
-    <ClCompile Include="LoadShaders.c">
-      <Filter>Source Files\GL</Filter>
-    </ClCompile>
     <ClCompile Include="Objects.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
@@ -60,9 +57,6 @@
       <Filter>Source Files\GL</Filter>
     </ClInclude>
     <ClInclude Include="GLVPSetup.h">
-      <Filter>Source Files\GL</Filter>
-    </ClInclude>
-    <ClInclude Include="LoadShaders.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
     <ClInclude Include="Objects.h">
