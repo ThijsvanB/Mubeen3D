@@ -1,0 +1,27 @@
+1. Setup rest of GUI
+ 1.1 Sizes calculator
+ 1.2 Menubar
+ 1.3 Toolbar
+ 1.4 ObjTree
+
+2. Maths
+ 2.1 Matrices
+
+3. Grid
+
+4. Input
+ 4.1 Mouse (panning, rotating of camera)
+ 4.2 Keys (shortcuts)
+
+5. Objects
+ 5.1 Drawing Objects
+ 5.2 Move 
+ 5.3 Rotate 
+ 5.4 scale
+ 5.5 vertex mode
+ 5.6 edge mode
+ 5.7 polygon mode
+
+6. Tools
+ 6.1 extrude
+ 6.2 vertex pen
