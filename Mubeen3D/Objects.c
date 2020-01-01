@@ -1,6 +1,6 @@
 #include "Objects.h"
 
-void DrawObj()
+void MUB_DrawObj()
 {
 	GLuint VAO;
 	glGenVertexArrays(1, &VAO);

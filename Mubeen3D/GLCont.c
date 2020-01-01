@@ -1,9 +1,9 @@
 #include "GLCont.h"
 
-BOOL CreateGLCont(HDC hdc, HGLRC hrc, HWND hwndparent)
+BOOL MUB_CreateGLCont(HDC hdc, HGLRC hrc, HWND hwndparent)
 {
 	PIXELFORMATDESCRIPTOR pfd;
-	HWND dhwnd = CreateDummyWindow(hwndparent);
+	HWND dhwnd = MUB_CreateDummyWindow(hwndparent);
 	if (dhwnd == NULL)
 	{
 		MessageBox(0, "Failed hwnd", "Failed hwnd", 0);
@@ -45,11 +45,11 @@ BOOL CreateGLCont(HDC hdc, HGLRC hrc, HWND hwndparent)
 	DestroyWindow(dhwnd);
 }
 
-HWND CreateDummyWindow(HWND hwndparent)
+HWND MUB_CreateDummyWindow(HWND hwndparent)
 {
 	WNDCLASS dwc = { 0 };
 
-	dwc.lpfnWndProc = DWndProc;
+	dwc.lpfnWndProc = MUB_DWndProc;
 	dwc.lpszClassName = "Dummyclass";
 
 	RegisterClass(&dwc);
@@ -62,7 +62,7 @@ HWND CreateDummyWindow(HWND hwndparent)
 	return dhwnd;
 }
 
-LRESULT CALLBACK DWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
+LRESULT CALLBACK MUB_DWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
 	static HDC hdc;
 	static HGLRC hrc;
@@ -70,13 +70,13 @@ LRESULT CALLBACK DWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 	{
 	case WM_CREATE:
 		hdc = GetDC(hwnd);
-		CreateDummyCont(hdc, hrc);
+		MUB_CreateDummyCont(hdc, hrc);
 		break;
 	}
 	return DefWindowProc(hwnd, umsg, wparam, lparam);
 }
 
-BOOL CreateDummyCont(HDC hdc, HGLRC hrc)
+BOOL MUB_CreateDummyCont(HDC hdc, HGLRC hrc)
 {
 	PIXELFORMATDESCRIPTOR pfd =
 	{

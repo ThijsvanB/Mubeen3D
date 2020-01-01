@@ -1,4 +1,6 @@
 #include "MainWin.h"
 
+void MUB_CalcSizes();
+
 /*Initialize the GUI function*/
-void CreateGUI(HINSTANCE hInst);
+void MUB_CreateGUI(HINSTANCE hInst);

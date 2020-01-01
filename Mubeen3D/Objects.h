@@ -10,4 +10,4 @@ struct object
 	
 };
 
-void DrawObj();
+void MUB_DrawObj();

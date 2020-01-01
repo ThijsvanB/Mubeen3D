@@ -1,7 +1,7 @@
 #include "GUI.h"
 
-void CreateGUI(HINSTANCE hInst)
+void MUB_CreateGUI(HINSTANCE hInst)
 {
 	/*Create the Main Window*/
-	HWND hwnd = CreateMainWin(hInst, "Mubeen3D");
+	HWND hwnd = MUB_CreateMainWin(hInst, "Mubeen3D");
 }

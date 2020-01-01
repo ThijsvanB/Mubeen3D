@@ -1,7 +1,7 @@
 #include "Objects.h"
 #include <Windows.h>
 
-void InitVp(LPARAM lparam);
+void MUB_InitVp(LPARAM lparam);
 
 /*Make the viewport display 3d things*/
-void Render(HDC g_hdc);
+void MUB_Render(HDC g_hdc);

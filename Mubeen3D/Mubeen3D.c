@@ -1,8 +1,5 @@
 /*Mubeen3D.c contains the "Main" function, which startsup the app*/
 
-/*Things to make windows.h window work*/
-#pragma comment(linker, "/subsystem:windows /ENTRY:mainCRTStartup")
-
 /*The GUI init functions*/
 #include "GUI.h"
 
@@ -13,7 +10,7 @@ int main(int agrc, char argv[])
 	HINSTANCE hInst = GetModuleHandle(NULL);
 
 	/*Initialize the GUI*/
-	CreateGUI(hInst);
+	MUB_CreateGUI(hInst);
 
 	/*The Main loop*/
 	MSG msg = { 0 };

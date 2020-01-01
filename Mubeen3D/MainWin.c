@@ -1,12 +1,12 @@
 #include "MainWin.h"
 
-HWND CreateMainWin(HINSTANCE hInst, LPCSTR title)
+HWND MUB_CreateMainWin(HINSTANCE hInst, LPCSTR title)
 {
 	WNDCLASS wc = {0};
 
 	wc.hInstance = hInst;
 	wc.lpszClassName = "Main class";
-	wc.lpfnWndProc = MainWndProc;
+	wc.lpfnWndProc = MUB_MainWndProc;
 	wc.style = CS_VREDRAW | CS_HREDRAW | CS_OWNDC;
 	wc.hbrBackground = CreateSolidBrush(RGB(255, 255, 255));
 
@@ -20,7 +20,7 @@ HWND CreateMainWin(HINSTANCE hInst, LPCSTR title)
 	return hwnd;
 }
 
-LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
+LRESULT CALLBACK MUB_MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
 	static HDC hdc, g_hdc;
 	static HGLRC hrc;
@@ -30,13 +30,12 @@ LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 	{
 	case WM_CREATE:
 		hdc = GetDC(hwnd);
-		CreateGLCont(hdc, hrc, hwnd);
-		ohwnd = CreateObjTree(hwnd);
+		MUB_CreateGLCont(hdc, hrc, hwnd);
 		break;
 	case WM_PAINT:
-		InitVp(lparam);
+		MUB_InitVp(lparam);
 		g_hdc = GetDC(hwnd);
-		Render(g_hdc);
+		MUB_Render(g_hdc);
 		break;
 	case WM_ERASEBKGND:
 		return 1;
@@ -45,26 +44,5 @@ LRESULT CALLBACK MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 		PostQuitMessage(0);
 		break;
 	}
-	return DefWindowProc(hwnd, umsg, wparam, lparam);
-}
-
-HWND CreateObjTree(HWND parent) {
-	WNDCLASS owc = { 0 };
-
-	owc.style = CS_VREDRAW | CS_HREDRAW | CS_OWNDC;
-	owc.lpfnWndProc = ObjProc;
-	owc.lpszClassName = "ObjClass";
-
-	RegisterClass(&owc);
-
-	HWND hwnd = CreateWindowEx(0, owc.lpszClassName, " ",
-		WS_VISIBLE | WS_CHILD,
-		0, 0, 500, 500,
-		parent, NULL, NULL, NULL);
-
-	return hwnd;
-}
-
-static LRESULT CALLBACK ObjProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam) {
 	return DefWindowProc(hwnd, umsg, wparam, lparam);
 }
