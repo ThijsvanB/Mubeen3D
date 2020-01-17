@@ -14,7 +14,7 @@ HWND MUB_CreateMainWin(HINSTANCE hInst, LPCSTR title)
 
 	HWND hwnd = CreateWindowEx(0, wc.lpszClassName, title,
 		WS_OVERLAPPEDWINDOW | WS_VISIBLE | WS_MAXIMIZE | WS_CLIPCHILDREN | WS_CLIPSIBLINGS,
-		0, 0, 1920, 1080,
+		0, 0, 0, 0,
 		NULL, NULL, hInst, NULL);
 
 	return hwnd;

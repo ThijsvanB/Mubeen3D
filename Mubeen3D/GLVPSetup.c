@@ -5,6 +5,8 @@ void MUB_InitVp(LPARAM lparam) {
 	glViewport(50, 100, 1552, 880);
 	glScissor(50, 100, 1552, 880);
 	glClearColor(0.0f, 0.0f, 0.2f, 0.0f);
+
+	gluPerspective(50.0f, 16 / 9, 0.1f, 100.f);
 }
 
 void MUB_Render(HDC g_hdc)

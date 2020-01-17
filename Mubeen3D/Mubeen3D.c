@@ -9,8 +9,11 @@ int main(int agrc, char argv[])
 	/*Get the handle for the gui*/
 	HINSTANCE hInst = GetModuleHandle(NULL);
 
+	/*Gui structure*/
+	struct GUI gui;
+
 	/*Initialize the GUI*/
-	MUB_CreateGUI(hInst);
+	MUB_CreateGUI(hInst, &gui);
 
 	/*The Main loop*/
 	MSG msg = { 0 };
@@ -19,5 +22,7 @@ int main(int agrc, char argv[])
 		TranslateMessage(&msg);
 		DispatchMessage(&msg);
 	}
+
+	/*Close the app*/
 	return 0;
 }
