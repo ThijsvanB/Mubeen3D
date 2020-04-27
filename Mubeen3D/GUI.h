@@ -1,10 +1,11 @@
-#include "MainWin.h"
+#include <Windows.h>
 
 struct GUI {
 	int Vpxpos, Vpypos, Vpwidth, Vpheight;
 };
 
-struct GUI MUB_CalcSizes();
+struct GUI MUB_CreateGUI();
 
-/*Initialize the GUI function*/
-void MUB_CreateGUI(struct GUI* gui, HINSTANCE hInst);
+struct GUI MUB_GUICalcSizes();
+
+void MUB_DestroyGUI(struct GUI* gui);

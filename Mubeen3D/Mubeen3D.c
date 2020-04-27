@@ -1,21 +1,17 @@
 /*Mubeen3D.c contains the "Main" function, which startsup the app*/
 
-/*The GUI init functions*/
-#include "GUI.h"
+#include "MainWin.h"
 
 /*Main function*/
-int main(int agrc, char argv[])
+int main(int agrc, char** argv)
 {
-	/*Get the handle for the gui*/
+	/*Setup the main window. All the drawing is done in the window procedure*/
 	HINSTANCE hInst = GetModuleHandle(NULL);
 
-	/*Gui structure*/
-	struct GUI gui;
+	HWND hwnd = MUB_CreateMainWin(hInst, "Mubeen3D");
 
-	/*Initialize the GUI*/
-	MUB_CreateGUI(hInst, &gui);
 
-	/*The Main loop*/
+	/*The Main message loop*/
 	MSG msg = { 0 };
 	while (GetMessage(&msg, NULL, 0, 0))
 	{

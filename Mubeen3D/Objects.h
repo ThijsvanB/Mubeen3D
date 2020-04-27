@@ -7,7 +7,6 @@ struct object
 	int type;
 	/*Vertices, only for polygon*/
 	GLfloat vertices[][3];
-	
 };
 
 void MUB_DrawObj();

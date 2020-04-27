@@ -1,12 +1,14 @@
 #include "GUI.h"
 
-void MUB_CreateGUI(struct GUI* gui, HINSTANCE hInst)
-{
-	/*Create the Main Window*/
-	HWND hwnd = MUB_CreateMainWin(hInst, "Mubeen3D");
+struct GUI MUB_CreateGUI() {
+	struct GUI gui;
+
+	gui = MUB_GUICalcSizes();
+
+	return gui;
 }
 
-struct GUI MUB_CalcSizes() {
+struct GUI MUB_GUICalcSizes() {
 	int winwidth = GetSystemMetrics(SM_CXSCREEN);
 	int winheight = GetSystemMetrics(SM_CYSCREEN);
 
@@ -16,9 +18,13 @@ struct GUI MUB_CalcSizes() {
 	struct GUI gui;
 
 	gui.Vpxpos = chunkwidth * 1;
-	gui.Vpwidth = chunkwidth * 7;
+	gui.Vpwidth = chunkwidth * 9;
 	gui.Vpypos = chunkheight * 1;
-	gui.Vpheight = chunkheight * 5;
+	gui.Vpheight = chunkheight * 6;
 
 	return gui;
+}
+
+void MUB_DestroyGUI(struct GUI* gui) {
+
 }

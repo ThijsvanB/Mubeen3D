@@ -24,10 +24,8 @@ struct Renderer render;
 
 LRESULT CALLBACK MUB_MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
-	static HDC hdc, g_hdc;
+	HDC hdc, g_hdc;
 	static HGLRC hrc;
-	HWND ohwnd;
-	RECT rect;
 	switch (umsg)
 	{
 	case WM_CREATE:
@@ -43,6 +41,8 @@ LRESULT CALLBACK MUB_MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lpa
 		return 1;
 		break;
 	case WM_DESTROY:
+		wglMakeCurrent(NULL, NULL);
+		wglDeleteContext(hrc);
 		PostQuitMessage(0);
 		break;
 	}

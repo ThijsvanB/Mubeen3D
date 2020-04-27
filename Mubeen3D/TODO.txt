@@ -13,7 +13,7 @@
  4.1 Mouse (panning, rotating of camera)
 
 5. Objects
- 5.1 Drawing Objects
+ 5.1 Drawing Objects solid&wireframe
  5.2 Move 
  5.3 Rotate 
  5.4 scale
