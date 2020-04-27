@@ -3,6 +3,7 @@
 BOOL MUB_CreateGLCont(HDC hdc, HGLRC hrc, HWND hwndparent)
 {
 	PIXELFORMATDESCRIPTOR pfd;
+
 	HWND dhwnd = MUB_CreateDummyWindow(hwndparent);
 	if (dhwnd == NULL)
 	{

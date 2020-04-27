@@ -124,18 +124,20 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="GLCont.c" />
-    <ClCompile Include="GLVPSetup.c" />
+    <ClCompile Include="Renderer.c" />
     <ClCompile Include="GUI.c" />
     <ClCompile Include="MainWin.c" />
     <ClCompile Include="Mubeen3D.c" />
     <ClCompile Include="Objects.c" />
+    <ClCompile Include="SetShaders.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GLCont.h" />
-    <ClInclude Include="GLVPSetup.h" />
+    <ClInclude Include="Renderer.h" />
     <ClInclude Include="GUI.h" />
     <ClInclude Include="MainWin.h" />
     <ClInclude Include="Objects.h" />
+    <ClInclude Include="SetShaders.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Fragmentshader.frag" />

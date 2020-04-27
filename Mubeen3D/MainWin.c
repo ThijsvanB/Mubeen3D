@@ -20,6 +20,8 @@ HWND MUB_CreateMainWin(HINSTANCE hInst, LPCSTR title)
 	return hwnd;
 }
 
+struct Renderer render;
+
 LRESULT CALLBACK MUB_MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam)
 {
 	static HDC hdc, g_hdc;
@@ -31,11 +33,11 @@ LRESULT CALLBACK MUB_MainWndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lpa
 	case WM_CREATE:
 		hdc = GetDC(hwnd);
 		MUB_CreateGLCont(hdc, hrc, hwnd);
+		MUB_InitRnd(&render);
 		break;
 	case WM_PAINT:
-		MUB_InitVp(lparam);
 		g_hdc = GetDC(hwnd);
-		MUB_Render(g_hdc);
+		MUB_Render(&render, g_hdc);
 		break;
 	case WM_ERASEBKGND:
 		return 1;

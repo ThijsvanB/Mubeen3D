@@ -1,5 +1,5 @@
 #include "GLCont.h"
-#include "GLVPSetup.h"
+#include "Renderer.h"
 
 /*Main Window function*/
 HWND MUB_CreateMainWin(HINSTANCE hInst, LPCSTR title);

@@ -39,10 +39,13 @@
     <ClCompile Include="GLCont.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
-    <ClCompile Include="GLVPSetup.c">
+    <ClCompile Include="Objects.c">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
-    <ClCompile Include="Objects.c">
+    <ClCompile Include="Renderer.c">
+      <Filter>Source Files\GL</Filter>
+    </ClCompile>
+    <ClCompile Include="SetShaders.cpp">
       <Filter>Source Files\GL</Filter>
     </ClCompile>
   </ItemGroup>
@@ -56,10 +59,13 @@
     <ClInclude Include="GLCont.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
-    <ClInclude Include="GLVPSetup.h">
+    <ClInclude Include="Objects.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
-    <ClInclude Include="Objects.h">
+    <ClInclude Include="Renderer.h">
+      <Filter>Source Files\GL</Filter>
+    </ClInclude>
+    <ClInclude Include="SetShaders.h">
       <Filter>Source Files\GL</Filter>
     </ClInclude>
   </ItemGroup>
