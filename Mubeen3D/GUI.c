@@ -6,11 +6,19 @@ void MUB_CreateGUI(struct GUI* gui, HINSTANCE hInst)
 	HWND hwnd = MUB_CreateMainWin(hInst, "Mubeen3D");
 }
 
-void MUB_CalcSizes(struct GUI* gui, int winx, int winy) {
-	if (winx / winy == 16 / 9) {
-		int winxi = winx / 20;
-		int winyi = winy / 20;
-		gui->Vpwidth = winxi * 12;
-		gui->Vpwidth = winyi * 12;
-	}
+struct GUI MUB_CalcSizes() {
+	int winwidth = GetSystemMetrics(SM_CXSCREEN);
+	int winheight = GetSystemMetrics(SM_CYSCREEN);
+
+	int chunkwidth = winwidth / 14;
+	int chunkheight = chunkwidth;
+
+	struct GUI gui;
+
+	gui.Vpxpos = chunkwidth * 1;
+	gui.Vpwidth = chunkwidth * 7;
+	gui.Vpypos = chunkheight * 1;
+	gui.Vpheight = chunkheight * 5;
+
+	return gui;
 }

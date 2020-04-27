@@ -4,7 +4,7 @@ struct GUI {
 	int Vpxpos, Vpypos, Vpwidth, Vpheight;
 };
 
-void MUB_CalcSizes(struct GUI* gui, int winx, int winy);
+struct GUI MUB_CalcSizes();
 
 /*Initialize the GUI function*/
 void MUB_CreateGUI(struct GUI* gui, HINSTANCE hInst);
