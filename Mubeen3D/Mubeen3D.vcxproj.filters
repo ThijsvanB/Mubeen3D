@@ -19,14 +19,9 @@
     <Filter Include="Source Files\GUI">
       <UniqueIdentifier>{abee9747-79d2-4982-b456-3a1986b37c96}</UniqueIdentifier>
     </Filter>
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Vertexshader.vert">
-      <Filter>Shaders</Filter>
-    </None>
-    <None Include="Fragmentshader.frag">
-      <Filter>Shaders</Filter>
-    </None>
+    <Filter Include="Source Files\Rendering">
+      <UniqueIdentifier>{537e2836-4e98-4258-bd09-c094b39876e2}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <Text Include="TODO.txt">
@@ -43,6 +38,9 @@
     <ClCompile Include="MB3_GlContext.cpp">
       <Filter>Source Files\GUI</Filter>
     </ClCompile>
+    <ClCompile Include="MB3_Renderer.cpp">
+      <Filter>Source Files\Rendering</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_MainWin.h">
@@ -50,6 +48,9 @@
     </ClInclude>
     <ClInclude Include="MB3_GlContext.h">
       <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="MB3_Renderer.h">
+      <Filter>Source Files\Rendering</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

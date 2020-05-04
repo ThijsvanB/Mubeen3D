@@ -19,18 +19,14 @@ HWND CreateWin() {
 	return hwnd;
 }
 
+MB3_Renderer Renderer;
+
 LRESULT CALLBACK WndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam) {
 	static HDC hdc;
 	static HGLRC hrc;
 	switch (umsg) {
 	case WM_PAINT:
-		hdc = GetDC(hwnd);
-
-		glClearColor(0.0f, 0.0f, 0.2f, 0.0f);
-		glClear(GL_COLOR_BUFFER_BIT);
-
-		SwapBuffers(hdc);
-		ReleaseDC(hwnd, hdc);
+		Renderer.Render(hwnd);
 		break;
 	case WM_CREATE:
 		hdc = GetDC(hwnd);
@@ -38,8 +34,12 @@ LRESULT CALLBACK WndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam) {
 		wglMakeCurrent(hdc, hrc);
 
 		ReleaseDC(hwnd, hdc);
+
+		Renderer.Init();
 		break;
 	case WM_DESTROY:
+		Renderer.Destroy();
+
 		wglMakeCurrent(NULL, NULL);
 		wglDeleteContext(hrc);
 		ReleaseDC(hwnd, hdc);
