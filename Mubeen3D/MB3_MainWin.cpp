@@ -20,8 +20,30 @@ HWND CreateWin() {
 }
 
 LRESULT CALLBACK WndProc(HWND hwnd, UINT umsg, WPARAM wparam, LPARAM lparam) {
+	static HDC hdc;
+	static HGLRC hrc;
 	switch (umsg) {
+	case WM_PAINT:
+		hdc = GetDC(hwnd);
+
+		glClearColor(0.0f, 0.0f, 0.2f, 0.0f);
+		glClear(GL_COLOR_BUFFER_BIT);
+
+		SwapBuffers(hdc);
+		ReleaseDC(hwnd, hdc);
+		break;
+	case WM_CREATE:
+		hdc = GetDC(hwnd);
+		hrc = CreateGLContext(hwnd);
+		wglMakeCurrent(hdc, hrc);
+
+		ReleaseDC(hwnd, hdc);
+		break;
 	case WM_DESTROY:
+		wglMakeCurrent(NULL, NULL);
+		wglDeleteContext(hrc);
+		ReleaseDC(hwnd, hdc);
+
 		PostQuitMessage(0);
 		break;
 	}

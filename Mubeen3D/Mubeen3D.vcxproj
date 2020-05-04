@@ -130,10 +130,12 @@
     <Text Include="TODO.txt" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="MB3_GlContext.cpp" />
     <ClCompile Include="MB3_MainWin.cpp" />
     <ClCompile Include="Mubeen3D.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="MB3_GlContext.h" />
     <ClInclude Include="MB3_MainWin.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

@@ -1,7 +1,7 @@
 #pragma once
 #define UNICODE
 
-#include <Windows.h>
+#include "MB3_GlContext.h"
 
 HWND CreateWin();
 
