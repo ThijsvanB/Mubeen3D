@@ -1,26 +1,38 @@
-1. Setup rest of GUI
- 1.1 Sizes calculator
- 1.2 Menubar
- 1.3 Toolbar
- 1.4 ObjTree
+1. Setup Begin Gui                          Deadline: 1 June 2020
+ 1.1 MainWin
+ 1.2 Viewport
 
-2. Maths
- 2.1 Matrices
+2. Shaders                                  Deadline: 1 July 2020
+ 2.1 Rewrite shader loader
+ 2.2 Matrices (glm for now, will make my own in the future)
+ 2.3 Colours, Elements
+ 2.4 Lighting
 
-3. Grid
+3. Rendering                                Deadline: 1 August 2020
+ 3.1 Grid
+ 3.2 Objects (solid & wireframe)
 
-4. Input
- 4.1 Mouse (panning, rotating of camera)
+4. Files                                    Deadline: 1 September 2020
+ 4.1 Obj files
 
-5. Objects
- 5.1 Drawing Objects solid&wireframe
- 5.2 Move 
- 5.3 Rotate 
- 5.4 scale
- 5.5 vertex mode
- 5.6 edge mode
- 5.7 polygon mode
+5. Input                                    Deadline: 1 Oktober 2020
+ 5.1 Mouse (panning, rotating of camera)
 
-6. Tools
- 6.1 extrude
- 6.2 vertex pen
+6. Objects transform                        Deadline: 30 Oktober
+ 6.1 Move 
+ 6.2 Rotate 
+ 6.3 scale
+ 6.4 vertex mode
+ 6.5 edge mode
+ 6.6 polygon mode
+
+7. Tools                                    Deadline: 20 November2020
+ 7.1 extrude
+ 7.2 vertex pen
+
+8. maths                                    Deadline: 10 December 2020
+ 8.1 shader matrices        
+
+9. Rest of Gui                              Deadline: 15 December 2020
+
+V1 done:                                    Deadline: 31 December 2020

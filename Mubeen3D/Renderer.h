@@ -1,6 +1,3 @@
-#include <gl/glew.h>
-#include <Windows.h>
-
 #include "GUI.h"
 #include "SetShaders.h"
 
