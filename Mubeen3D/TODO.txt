@@ -1,10 +1,10 @@
-1. Setup Begin Gui                          Deadline: 1 June 2020
+1. Setup Begin Gui                          Deadline: 1 June 2020       Done: 6 May 2020
  1.1 MainWin                                Done
- 1.2 basic renderer                         Done
- 1.3 Viewport                               Done
+ 1.2 basic renderer                         
+ 1.3 Viewport                               Done            
 
 2. Shaders                                  Deadline: 1 July 2020
- 2.1 Rewrite shader loader
+ 2.1 Shader loader
  2.2 Matrices (glm for now, will make my own in the future)
  2.3 Colours, Elements
  2.4 Lighting

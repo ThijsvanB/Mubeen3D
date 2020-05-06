@@ -1,8 +1,9 @@
 #pragma once
-#include <gl/glew.h>
-#include <gl/wglew.h>
-
+#include "MB3_Viewport.h"
 class MB3_Renderer {
+private:
+	MB3_Viewport MainViewport;
+
 public:
 	MB3_Renderer();
 	~MB3_Renderer();

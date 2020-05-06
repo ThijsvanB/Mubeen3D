@@ -41,6 +41,9 @@
     <ClCompile Include="MB3_Renderer.cpp">
       <Filter>Source Files\Rendering</Filter>
     </ClCompile>
+    <ClCompile Include="MB3_Viewport.cpp">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_MainWin.h">
@@ -51,6 +54,9 @@
     </ClInclude>
     <ClInclude Include="MB3_Renderer.h">
       <Filter>Source Files\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="MB3_Viewport.h">
+      <Filter>Source Files\GUI</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
