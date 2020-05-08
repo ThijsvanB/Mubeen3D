@@ -28,7 +28,12 @@ void MB3_Renderer::Init() {
 
 	this->shaders.Init();
 
-	this->shaders.AddShader("VertShader.vert", "FragShader.frag");
+	char shaders[][260] = {
+		"VertShader.vert",
+		"FragShader.frag"
+	};
+
+	this->shaders.AddShader(shaders, 2);
 }
 
 void MB3_Renderer::Render(HWND hwnd) {

@@ -1,4 +1,6 @@
 #pragma once
+#pragma warning(disable : 4996)
+
 #include <fstream>
 #include <string>
 #include <sstream>
@@ -13,7 +15,7 @@ public:
 
 	void Init();
 
-	void AddShader(const char* VertFile, const char* FragFile);
+	void AddShader(char FileNames[][260], int filecount);
 
 	void Destroy();
 };

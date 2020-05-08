@@ -16,46 +16,43 @@ void MB3_Shaders::Destroy() {
 	glDeleteProgram(this->Program);
 }
 
-void MB3_Shaders::AddShader(const char* VertFile, const char* FragFile) {
+void MB3_Shaders::AddShader(char FileNames[][260], int filecount) {
 	std::ifstream file;
-	std::streamsize size;
+	std::string ShadStr;
+	std::stringstream ShadSStr;
 
-	std::string VertStr;
-	std::string FragStr;
+	GLuint Shaders[2];
 
-	std::stringstream VertSStr;
-	std::stringstream FragSStr;
+	for (int i = 0; i < 2; i++) {
+		char* check = strrchr(FileNames[i], '.');
 
-	file.open(VertFile);
-	VertSStr << file.rdbuf();
-	VertStr = VertSStr.str();
-	file.close();
+		file.open(FileNames[i]);
+		ShadSStr << file.rdbuf();
+		ShadStr = ShadSStr.str();
+		file.close();
 
-	file.open(FragFile);
-	FragSStr << file.rdbuf();
-	FragStr = FragSStr.str();
-	file.close();
+		const char* ShadSrc = ShadStr.c_str();
 
-	const char* VertSrc = VertStr.c_str();
-	const char* FragSrc = FragStr.c_str();
+		if (strcmp(check, ".vert") == 0) {
+			Shaders[i] = glCreateShader(GL_VERTEX_SHADER);
+		}
+		else if (strcmp(check, ".frag") == 0) {
+			Shaders[i] = glCreateShader(GL_FRAGMENT_SHADER);
+		}
 
-	GLuint VertShader = glCreateShader(GL_VERTEX_SHADER);
-	GLuint FragShader = glCreateShader(GL_FRAGMENT_SHADER);
+		glShaderSource(Shaders[i], 1, &ShadSrc, NULL);
+		glCompileShader(Shaders[i]);
 
-	glShaderSource(VertShader, 1, &VertSrc, NULL);
-	glCompileShader(VertShader);
+		glAttachShader(this->Program, Shaders[i]);
 
-	glShaderSource(FragShader, 1, &FragSrc, NULL);
-	glCompileShader(FragShader);
-
-	glAttachShader(this->Program, VertShader);
-	glAttachShader(this->Program, FragShader);
+		ShadSStr.str(std::string());
+		ShadStr.clear();
+	}
 
 	glLinkProgram(this->Program);
 
-	glDetachShader(this->Program, VertShader);
-	glDetachShader(this->Program, FragShader);
-
-	glDeleteShader(VertShader);
-	glDeleteShader(FragShader);
+	for (int i = 0; i < 2; i++) {
+		glDetachShader(this->Program, Shaders[i]);
+		glDeleteShader(Shaders[i]);
+	}
 }

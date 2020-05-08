@@ -4,8 +4,8 @@
  1.3 Viewport                               Done            
 
 2. Shaders                                  Deadline: 1 July 2020
- 2.1 Shader loader
- 2.2 Matrices (glm for now, will make my own in the future)
+ 2.1 Shader loader                          Done
+ 2.2 Matrices (glm, will change)
  2.3 Colours, Elements
  2.4 Lighting
 
