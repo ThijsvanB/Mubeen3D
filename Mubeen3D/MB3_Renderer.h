@@ -4,6 +4,7 @@ class MB3_Renderer {
 private:
 	MB3_Viewport MainViewport;
 
+	GLuint VAO, VBO;
 public:
 	MB3_Renderer();
 	~MB3_Renderer();

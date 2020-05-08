@@ -13,8 +13,6 @@ public:
 
 	void Set(int x, int y, int w, int h);
 
-	void Draw();
-
 	void Destroy();
 };
 

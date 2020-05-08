@@ -15,9 +15,7 @@ void MB3_Viewport::Set(int x, int y, int w, int h) {
 	this->height = h;
 
 	glEnable(GL_SCISSOR_TEST);
-}
 
-void MB3_Viewport::Draw() {
 	glScissor(this->xpos, this->ypos, this->width, this->height);
 	glViewport(this->xpos, this->ypos, this->width, this->height);
 }
