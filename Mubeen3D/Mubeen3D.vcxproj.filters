@@ -44,6 +44,9 @@
     <ClCompile Include="MB3_Viewport.cpp">
       <Filter>Source Files\GUI</Filter>
     </ClCompile>
+    <ClCompile Include="MB3_Shaders.cpp">
+      <Filter>Source Files\Rendering</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_MainWin.h">
@@ -58,5 +61,16 @@
     <ClInclude Include="MB3_Viewport.h">
       <Filter>Source Files\GUI</Filter>
     </ClInclude>
+    <ClInclude Include="MB3_Shaders.h">
+      <Filter>Source Files\Rendering</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="VertShader.vert">
+      <Filter>Shaders</Filter>
+    </None>
+    <None Include="FragShader.frag">
+      <Filter>Shaders</Filter>
+    </None>
   </ItemGroup>
 </Project>

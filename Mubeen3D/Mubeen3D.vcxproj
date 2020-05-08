@@ -127,6 +127,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="MB3_GlContext.cpp" />
+    <ClCompile Include="MB3_Shaders.cpp" />
     <ClCompile Include="MB3_MainWin.cpp" />
     <ClCompile Include="MB3_Renderer.cpp" />
     <ClCompile Include="Mubeen3D.cpp" />
@@ -134,9 +135,14 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_GlContext.h" />
+    <ClInclude Include="MB3_Shaders.h" />
     <ClInclude Include="MB3_MainWin.h" />
     <ClInclude Include="MB3_Renderer.h" />
     <ClInclude Include="MB3_Viewport.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FragShader.frag" />
+    <None Include="VertShader.vert" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

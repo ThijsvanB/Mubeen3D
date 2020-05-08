@@ -25,12 +25,18 @@ void MB3_Renderer::Init() {
 	glGenBuffers(1, &this->VBO);
 	glBindBuffer(GL_ARRAY_BUFFER, this->VBO);
 	glBufferData(GL_ARRAY_BUFFER, sizeof(verts), verts, GL_STATIC_DRAW);
+
+	this->shaders.Init();
+
+	this->shaders.AddShader("VertShader.vert", "FragShader.frag");
 }
 
 void MB3_Renderer::Render(HWND hwnd) {
 	HDC hdc = GetDC(hwnd);
 
-	glClear(GL_COLOR_BUFFER_BIT);
+	glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+
+	glUseProgram(this->shaders.Program);
 
 	glEnableVertexAttribArray(0);
 	glBindBuffer(GL_ARRAY_BUFFER, this->VBO);
@@ -46,6 +52,8 @@ void MB3_Renderer::Render(HWND hwnd) {
 
 void MB3_Renderer::Destroy() {
 	this->MainViewport.Destroy();
+	
+	this->shaders.Destroy();
 
 	glDeleteBuffers(1, &this->VBO);
 	glDeleteVertexArrays(1, &this->VAO);
