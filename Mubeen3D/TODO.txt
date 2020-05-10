@@ -5,8 +5,8 @@
 
 2. Shaders                                  Deadline: 1 July 2020
  2.1 Shader loader                          Done
- 2.2 Matrices (glm, will change)
- 2.3 Colours, Elements
+ 2.2 Matrices (glm, will change)            Done
+ 2.3 Colours, Elements                      
  2.4 Lighting
 
 3. Rendering                                Deadline: 1 August 2020
