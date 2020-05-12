@@ -130,15 +130,19 @@
     <ClCompile Include="MB3_Shaders.cpp" />
     <ClCompile Include="MB3_MainWin.cpp" />
     <ClCompile Include="MB3_Renderer.cpp" />
+    <ClCompile Include="MB3_Vec.cpp" />
     <ClCompile Include="Mubeen3D.cpp" />
     <ClCompile Include="MB3_Viewport.cpp" />
+    <ClCompile Include="MB3_Normals.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_GlContext.h" />
     <ClInclude Include="MB3_Shaders.h" />
     <ClInclude Include="MB3_MainWin.h" />
     <ClInclude Include="MB3_Renderer.h" />
+    <ClInclude Include="MB3_Vec.h" />
     <ClInclude Include="MB3_Viewport.h" />
+    <ClInclude Include="MB3_Normals.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="FragShader.frag" />

@@ -22,6 +22,9 @@
     <Filter Include="Source Files\Rendering">
       <UniqueIdentifier>{537e2836-4e98-4258-bd09-c094b39876e2}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Calculating">
+      <UniqueIdentifier>{8010c314-ce19-4a5f-beff-cbcefaf4149f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <Text Include="TODO.txt">
@@ -47,6 +50,12 @@
     <ClCompile Include="MB3_Shaders.cpp">
       <Filter>Source Files\Rendering</Filter>
     </ClCompile>
+    <ClCompile Include="MB3_Normals.cpp">
+      <Filter>Source Files\Calculating</Filter>
+    </ClCompile>
+    <ClCompile Include="MB3_Vec.cpp">
+      <Filter>Source Files\Calculating</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MB3_MainWin.h">
@@ -63,6 +72,12 @@
     </ClInclude>
     <ClInclude Include="MB3_Shaders.h">
       <Filter>Source Files\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="MB3_Normals.h">
+      <Filter>Source Files\Calculating</Filter>
+    </ClInclude>
+    <ClInclude Include="MB3_Vec.h">
+      <Filter>Source Files\Calculating</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

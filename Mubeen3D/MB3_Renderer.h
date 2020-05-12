@@ -3,15 +3,17 @@
 
 #include "MB3_Viewport.h"
 #include "MB3_Shaders.h"
+#include "MB3_Normals.h"
 
 class MB3_Renderer {
 private:
 	MB3_Viewport MainViewport;
 	MB3_Shaders shaders;
 
-	GLuint VAO, VBO, CBO, EBO, Matrix;
+	GLuint VAO, VBO, CBO, NBO, EBO;
+	GLuint Matrix, ViewMatrix, ModelMatrix, Light;
 
-	glm::mat4 MVP;
+	glm::mat4 MVP, Model, View;
 
 public:
 	MB3_Renderer();
